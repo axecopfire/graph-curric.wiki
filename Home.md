@@ -38,9 +38,34 @@ To create the new content file click the `Save to Files and folders button`
 
 ![image](https://user-images.githubusercontent.com/24581531/192888233-c95c5dd4-e5b2-4fb2-a401-13a12b7837f7.png)
 
-Refresh the file list and it should have the new piece of content.
+Refresh the file list (refresh the browser) and it should have the new piece of content.
 
 ### Update Content
-### Add Content to Syllabus
-### Generate Curriculum for Vets Who Code
 
+Go to `https://localhost:3000/md`
+
+Choose any file in the md file list and edit it using the Markdown builder. Clicking Write File will save that file.
+
+![image](https://user-images.githubusercontent.com/24581531/193107112-2a3893f1-10cb-4152-af61-a57bd49dc896.png)
+
+### Update Syllabus
+
+Go to `https://localhost:3000/syllabus`
+
+Choose a curriculum (for this tutorial we'll be using the `web-curriculum`
+
+If you're adding a new piece of content to a week that already exists. Click the pencil in the `unallocated` column and choose the week you want to add it to.
+
+### Generate Curriculum for the Vets Who Code Web Curriculum
+
+Go to the VWC [web-curriculum](https://github.com/Vets-Who-Code/web-curriculum).
+
+// TODO: Need to add screenshots here. For some reason Github isn't accepting them.
+
+Create a new branch
+Note: The shortcut I use is to click the pencil in Github for the base README and add a space, it will automatically create a new branch.
+
+Create a Pull Request from that branch. 
+
+In the Pull Request description type `@generate`. This is the keyword that the Github action is listening for to generate a new curriculum. Wait for the action to complete and you should find a new comment in your PR conversation that shows a commit with the updated generated curriculum.
+ 
